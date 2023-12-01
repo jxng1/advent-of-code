@@ -8,14 +8,18 @@
 _Hope everyone's doing well. This is my repo of solutions for Advent of Code,
 starting from 2021. I hope to do this in multiple languages_ 😂 _!_
 
+2021: Java <br />
+2022: Java <br />
+2023: Kotlin
+
 - 🎉 **Task 1 Completed**
 
 - 🎊 **Task 1 & 2 Completed**
 
 ---
 
-|_Day_|_2021_|_2022_|
-|:---:|:---:|:---:|
+|_Day_|_2021_|_2022_|_2023_|
+|:---:|:---:|:---:|:---:|
 |1|[🎊](src/main/java/com/jxng1/aoc21/days/Day1.java)|[🎊](src/main/java/com/jxng1/aoc22/days/Day1.java)
 |2|[🎊](src/main/java/com/jxng1/aoc21/days/Day2.java)|[🎊](src/main/java/com/jxng1/aoc22/days/Day2.java)
 |3|[🎊](src/main/java/com/jxng1/aoc21/days/Day3.java)|[🎊](src/main/java/com/jxng1/aoc22/days/Day3.java)
