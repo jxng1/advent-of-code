@@ -29,7 +29,17 @@ class NewDayTests(unittest.TestCase):
                 "read_input(2026, 2)",
                 source_path.read_text(encoding="utf-8")
             )
-            ast.parse(source_path.read_text(encoding="utf-8"))
+            source = source_path.read_text(encoding="utf-8")
+            ast.parse(source)
+            self.assertIn("from time import perf_counter", source)
+            self.assertIn(
+                'logger.info("Part 1: %s (%.3f ms)", result, elapsed_ms)',
+                source
+            )
+            self.assertIn(
+                'logger.info("Part 2: %s (%.3f ms)", result, elapsed_ms)',
+                source
+            )
             ast.parse(test_path.read_text(encoding="utf-8"))
             self.assertIn(
                 "from aoc26.day02 import part1, part2",
