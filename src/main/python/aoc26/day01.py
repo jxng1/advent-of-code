@@ -1,5 +1,5 @@
-from aoc26.input_reader import read_input
-from aoc26.logger import get_logger
+from aoc.input_reader import read_input
+from aoc.logger import get_logger
 
 def part1(input_data: str) -> int | str:
     raise NotImplementedError("Implement the solution for part 1.")

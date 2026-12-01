@@ -2,8 +2,8 @@
   "name": "advent-of-code",
   "private": true,
   "scripts": {
-    "format": "prettier --write \"src/**/*.py\"",
-    "format:check": "prettier --check \"src/**/*.py\""
+    "format": "prettier --write \"src/**/*.py\" \"scripts/**/*.py\"",
+    "format:check": "prettier --check \"src/**/*.py\" \"scripts/**/*.py\""
   },
   "devDependencies": {
     "prettier": "^3.10.1",

@@ -45,3 +45,19 @@ starting from 2021. I hope to do this in multiple languages_ 😂 _!_
 |  23   |
 |  24   |
 |  25   |
+
+### Python day scaffolding
+
+In December, create files for the current day and year with:
+
+```powershell
+python scripts\new_day.py
+```
+
+To select a day and year manually (including outside December), use `--force`:
+
+```powershell
+python scripts\new_day.py --force --day 3 --year 2026
+```
+
+The command creates the solution, test, and input files and refuses to overwrite an existing solution or test.
