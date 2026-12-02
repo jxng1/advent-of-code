@@ -2,30 +2,22 @@ from aoc.input_reader import read_input
 from aoc.logger import get_logger
 from time import perf_counter
 
-indices = {color: i for i, color in enumerate("roygbv")}
-n = len(indices)
-
 def part1(input_data: str) -> int:
-    # "one"-liner of below, again assumes start at red
+    indices = {color: i for i, color in enumerate("roygbv")}
+    n = len(indices)
+
+    # "one"-liner of below, assumes start at red
     return (
         (indices[input_data[0]] - indices["r"]) % n
     ) + sum((indices[color] - indices[prev_color] - 1) % n + 1 for prev_color, color in zip(input_data.strip(), input_data.strip()[1:]))
 
-    # total = 0
-    # previous = indices[input_data[0]] - indices["r"]
-
-    # for color in input_data.strip():
-    #     current = indices[color]
-    #     total += (current - previous - 1) % n + 1
-    #     previous = current
-
-    # return total
-
 def part2(input_data: str) -> int | str:
-    # Assumes all colours are present, and we're starting from red
-    # To fix it for both cases we can check for count and also
-    # shift the start point e.g. if it was blue we would use bgyorv instead, etc
+    # Actually no need to do anything extra! The 'count - 1 *' saves us because if the colour doesn't exist
+    # like 'y' in the input, we actually correctly clean up after ourselves, it does mean requiring the
+    # + 5 at each add as opposed to removing it at the end though unless we get the keys that actually
+    # exist and did a n * len(pattern)
     
+    # Really funny (~0.03ms) runtime though!
     return (input_data.count("r") * 6) + 5 + ((input_data.count("v") - 1) * 6) + 5 + (
         (input_data.count("b") - 1) * 6
     ) + 5 + ((input_data.count("g") - 1) * 6) + 5 + (
