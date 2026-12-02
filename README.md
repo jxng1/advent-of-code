@@ -21,7 +21,7 @@ starting from 2021. I hope to do this in multiple languages_ 😂 _!_
 | _Day_ | _2021_                                              |                       _2022_                       | _2023_ |                _2026_                |
 | :---: | :-------------------------------------------------- | :------------------------------------------------: | :----: | :----------------------------------: |
 |   1   | [🎄](src/main/java/com/jxng1/aoc21/days/Day1.java)  | [🎄](src/main/java/com/jxng1/aoc22/days/Day1.java) |        | [🎄](src/main/python/aoc26/day01.py) |
-|   2   | [🎄](src/main/java/com/jxng1/aoc21/days/Day2.java)  | [🎄](src/main/java/com/jxng1/aoc22/days/Day2.java) |
+|   2   | [🎄](src/main/java/com/jxng1/aoc21/days/Day2.java)  | [🎄](src/main/java/com/jxng1/aoc22/days/Day2.java) |        | [🎄](src/main/python/aoc26/day02.py) |
 |   3   | [🎄](src/main/java/com/jxng1/aoc21/days/Day3.java)  | [🎄](src/main/java/com/jxng1/aoc22/days/Day3.java) |
 |   4   | [🎄](src/main/java/com/jxng1/aoc21/days/Day4.java)  | [🎄](src/main/java/com/jxng1/aoc22/days/Day4.java) |
 |   5   | [🎄](src/main/java/com/jxng1/aoc21/days/Day5.java)  | [🎄](src/main/java/com/jxng1/aoc22/days/Day5.java) |
