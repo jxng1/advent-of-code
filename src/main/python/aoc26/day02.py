@@ -1,13 +1,12 @@
 from aoc.input_reader import read_input
 from aoc.logger import get_logger
 from time import perf_counter
-from functools import reduce
-import os
 
 indices = {color: i for i, color in enumerate("roygbv")}
 n = len(indices)
 
 def part1(input_data: str) -> int:
+    # "one"-liner of below, again assumes start at red
     return (
         (indices[input_data[0]] - indices["r"]) % n
     ) + sum((indices[color] - indices[prev_color] - 1) % n + 1 for prev_color, color in zip(input_data.strip(), input_data.strip()[1:]))
@@ -23,6 +22,10 @@ def part1(input_data: str) -> int:
     # return total
 
 def part2(input_data: str) -> int | str:
+    # Assumes all colours are present, and we're starting from red
+    # To fix it for both cases we can check for count and also
+    # shift the start point e.g. if it was blue we would use bgyorv instead, etc
+    
     return (input_data.count("r") * 6) + 5 + ((input_data.count("v") - 1) * 6) + 5 + (
         (input_data.count("b") - 1) * 6
     ) + 5 + ((input_data.count("g") - 1) * 6) + 5 + (
