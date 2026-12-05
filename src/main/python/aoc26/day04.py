@@ -3,22 +3,13 @@ from aoc.logger import get_logger
 from time import perf_counter
 
 def repeats(s: str) -> bool:
-    r = s[0]
-
-    for c in s:
-        if (c == r or c == "?"):
-            pass
-        elif r == "?":
-            r = c
-        else:
-            return False
-    return True
+    return len(set(s) - {"?"}) > 1
 
 def smallest(s: str) -> int:
     for i in range(largest := len(s)):
         found = True
-        for j in range(i + 1):            
-            if not repeats(s[j::i + 1]):
+        for j in range(i + 1):
+            if repeats(s[j::i + 1]):
                 found = False
                 break
 
