@@ -64,6 +64,8 @@ def part2(input_data: str) -> int | str:
 
     def diamond(center, radius):
         cx, cy = center
+        
+        # set means duplicate points are removed
         return {
             (cx + sx * dx, cy + sy * (radius - dx))
             for dx in range(radius + 1)
@@ -78,10 +80,14 @@ def part2(input_data: str) -> int | str:
         candidates = None
         for pos, dists in refs:
             ring = diamond(pos, dists[node])
+            # intersection strips the possible candidates each time
             candidates = ring if candidates is None else candidates & ring
         return candidates
 
     while True:
+        # the candidates get smaller each time, as more reference points get
+        # added, if we only have 1 candidates that means we have found
+        # the node we're looking for
         candidates = locate(target)
         if candidates is not None and len(candidates) == 1:
             x, y = candidates.pop()
@@ -91,6 +97,9 @@ def part2(input_data: str) -> int | str:
             if node in known:
                 continue
             found = locate(node)
+            
+            # references grow if they only have a single found coordinate
+            # this builds our references and helps us remove candidates
             if found is not None and len(found) == 1:
                 refs.append((found.pop(), dist(g, node)))
                 known.add(node)
