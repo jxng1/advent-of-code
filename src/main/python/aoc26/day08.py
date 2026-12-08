@@ -13,7 +13,7 @@ def _char_at(seed: str, pos: int) -> str:
     # which itself comes from position 0, therefore we've found
     # the character's index in the seed
     # 25 -> 8 -> 0 -> v
-    
+
     # the maths behind it
     # finds which append contains dist through triangular number: n * (n + 1) / 2 == T(n)
     # so we need the largest n for which n * (n + 1) / 2 <= dist
@@ -25,7 +25,7 @@ def _char_at(seed: str, pos: int) -> str:
     # neg root is below zero and so can be discarded
     # n = floor((sqrt(1 + 8*dist) -(+) 1) / 2) =>
     # n = isqrt(1 + 8*dist) - 1) // 2
-    
+
     # chunk finds the position where n starts appending by using triangular sequence
     # pos gets rewound through the generated chunk to the earlier character copied there
     # e.g. n = 5, chunk = 23, pos = 25 -> target is 2 characters into the chunk, so it maps
@@ -77,7 +77,9 @@ def part2(input_data: str) -> int | str:
     start = int(start.split()[-1])
     length = int(length.split()[-1])
 
-    return "".join(_char_at(seed, position) for position in range(start - 1, start + length - 1))
+    return "".join(
+        _char_at(seed, position) for position in range(start - 1, start + length - 1)
+    )
 
 
 def main() -> None:
