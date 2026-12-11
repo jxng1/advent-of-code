@@ -24,13 +24,13 @@ starting from 2021. I hope to do this in multiple languages_ 😂 _!_
 |   2   | [🎄](src/main/java/com/jxng1/aoc21/days/Day2.java)  | [🎄](src/main/java/com/jxng1/aoc22/days/Day2.java) |        | [🎄](src/main/python/aoc26/day02.py) |
 |   3   | [🎄](src/main/java/com/jxng1/aoc21/days/Day3.java)  | [🎄](src/main/java/com/jxng1/aoc22/days/Day3.java) |        | [🎄](src/main/python/aoc26/day03.py) |
 |   4   | [🎄](src/main/java/com/jxng1/aoc21/days/Day4.java)  | [🎄](src/main/java/com/jxng1/aoc22/days/Day4.java) |        | [🎄](src/main/python/aoc26/day04.py) |
-|   5   | [🎄](src/main/java/com/jxng1/aoc21/days/Day5.java)  | [🎄](src/main/java/com/jxng1/aoc22/days/Day5.java) |        | [🎄](src/main/python/aoc26/day05.py) |     |
+|   5   | [🎄](src/main/java/com/jxng1/aoc21/days/Day5.java)  | [🎄](src/main/java/com/jxng1/aoc22/days/Day5.java) |        | [🎄](src/main/python/aoc26/day05.py) |
 |   6   | [🎄](src/main/java/com/jxng1/aoc21/days/Day6.java)  | [🎄](src/main/java/com/jxng1/aoc22/days/Day6.java) |        | [🎄](src/main/python/aoc26/day06.py) |
 |   7   | [🎄](src/main/java/com/jxng1/aoc21/days/Day7.java)  |                                                    |        | [🎄](src/main/python/aoc26/day07.py) |
 |   8   | [🎄](src/main/java/com/jxng1/aoc21/days/Day8.java)  |                                                    |        | [🎄](src/main/python/aoc26/day08.py) |
 |   9   | [🎄](src/main/java/com/jxng1/aoc21/days/Day9.java)  |                                                    |        | [🎄](src/main/python/aoc26/day09.py) |
 |  10   | [🎄](src/main/java/com/jxng1/aoc21/days/Day10.java) |                                                    |        | [🎄](src/main/python/aoc26/day10.py) |
-|  11   | [🎄](src/main/java/com/jxng1/aoc21/days/Day11.java) |                                                    |        |                                      |
+|  11   | [🎄](src/main/java/com/jxng1/aoc21/days/Day11.java) |                                                    |        | [🎄](src/main/python/aoc26/day11.py) |
 |  12   | [🎄](src/main/java/com/jxng1/aoc21/days/Day12.java) |                                                    |        |                                      |
 |  13   | [🎄](src/main/java/com/jxng1/aoc21/days/Day13.java) |                                                    |        |                  -                   |
 |  14   | [🎄](src/main/java/com/jxng1/aoc21/days/Day14.java) |                                                    |        |                  -                   |
