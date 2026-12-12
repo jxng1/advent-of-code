@@ -31,7 +31,7 @@ starting from 2021. I hope to do this in multiple languages_ 😂 _!_
 |   9   | [🎄](src/main/java/com/jxng1/aoc21/days/Day9.java)  |                                                    |        | [🎄](src/main/python/aoc26/day09.py) |
 |  10   | [🎄](src/main/java/com/jxng1/aoc21/days/Day10.java) |                                                    |        | [🎄](src/main/python/aoc26/day10.py) |
 |  11   | [🎄](src/main/java/com/jxng1/aoc21/days/Day11.java) |                                                    |        | [🎄](src/main/python/aoc26/day11.py) |
-|  12   | [🎄](src/main/java/com/jxng1/aoc21/days/Day12.java) |                                                    |        |                                      |
+|  12   | [🎄](src/main/java/com/jxng1/aoc21/days/Day12.java) |                                                    |        | [🎄](src/main/python/aoc26/day12.py) |
 |  13   | [🎄](src/main/java/com/jxng1/aoc21/days/Day13.java) |                                                    |        |                  -                   |
 |  14   | [🎄](src/main/java/com/jxng1/aoc21/days/Day14.java) |                                                    |        |                  -                   |
 |  15   | [🎄](src/main/java/com/jxng1/aoc21/days/Day15.java) |                                                    |        |                  -                   |
